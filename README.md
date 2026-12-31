@@ -58,7 +58,7 @@ Open [`index.html`](index.html) or [`SSBT COET.html`](SSBT%20COET.html) directly
   - Calculated safety buffer: *Can safely miss up to 27 sessions*.
   - 4 Key Metrics: Conducted (206), Attended (175), Absent (31), Required (75% Univ. Norm).
 - **Session Breakdown**:
-  - Theory: 85.5% (159 / 186)
+  - Theory: 85.5% (159 / 186).././
   - Practical: 93.3% (28 / 30)
 - **Subject-wise Attendance with Filter Pills**:
   - Filters: `All (7)`, `Theory (5)`, `Practical (2)`, `Critical (<75%)`.
