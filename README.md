@@ -97,7 +97,7 @@ cd "e:\CS DEPARTMENT PROJECT\departmental-system\ssbt-college-app\android"
 
 ---
 
-## 📂 Repository Structure
+## 📂 Repository Structure,.,.,,.///.,.//.,./
 
 ```
 ├── .gitignore
