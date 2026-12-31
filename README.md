@@ -17,7 +17,7 @@ Get the official **SSBT College Android App** directly on your device:
 - **Version**: 2.4.0 (Build 38)
 - **Minimum Android**: Android 8.0 (API 26) or higher
 - **Target Android**: Android 16 (API 36)
-- **Tech Stack**: 100% Jetpack Compose, Material 3, Kotlin Coroutines, Navigation Compose
+- **Tech Stack**: 100% Jetpack Compose, Material 3, Kotlin Coroutines, Navigation Compose!
 
 ---
 
